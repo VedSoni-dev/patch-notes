@@ -1,8 +1,8 @@
+![The hero fighting through a torchlit dungeon full of patched-in trampolines](https://raw.githubusercontent.com/VedSoni-dev/patch-notes/main/public/shots/cover.jpg)
+
 # PATCH NOTES
 
 Die. Write one new rule. Play the game you just changed.
-
-![A fight in the dungeon](public/shots/cover.jpg)
 
 A dungeon crawler for one to four players, in the browser. Every time you die, you write one new rule in plain English. An AI writes the code for it, a bot tests it, and it becomes part of your game. Then the boss patches you back.
 
