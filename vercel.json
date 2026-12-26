@@ -1,0 +1,45 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/game.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    }
+  ],
+  "functions": {
+    "api/index.mjs": {
+      "maxDuration": 300,
+      "memory": 2048,
+      "includeFiles": "{game/**,releases/**,runtime/**,protocol/**,node_modules/three/package.json,node_modules/three/build/**,node_modules/three/examples/jsm/**,node_modules/@types/**,node_modules/typescript/lib/lib*.d.ts,node_modules/esbuild/**,node_modules/@esbuild/**}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/:route",
+      "destination": "/api/index?route=:route"
+    }
+  ],
+  "cleanUrls": true
+}

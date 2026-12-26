@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PATCH NOTES: the dungeon you rewrite every time you die</title>
+<meta name="description" content="A browser roguelite where every death lets you write one new rule in plain English. An AI codes it into the game for real. Then the boss patches it back.">
+<meta property="og:title" content="PATCH NOTES">
+<meta property="og:description" content="Die. Write one new rule. Play the game you just changed.">
+<meta property="og:image" content="https://patch-notes-game-swart.vercel.app/shots/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15101a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><path fill='%232d2633' d='M0 0h8v8H0z'/><path fill='%23e6f22e' d='M2 2h4v4H2z'/></svg>">
+<script>/* Links with a code or a room in them go straight to the game. */ if (location.hostname === "patch-notes-publik.vercel.app" || /[#&](code|join)=/.test(location.hash) || new URLSearchParams(location.search).has("dev")) location.replace("/play" + location.search + location.hash);</script>
+</head>
+<body class="land">
+<header class="hero">
+  <div class="live" id="live" aria-hidden="true"></div>
+  <nav><a class="mark" href="/">PATCH <b>NOTES</b></a><a href="#how">How it works</a><a href="#ai">Your AI</a><a href="#friends">Friends</a></nav>
+  <div class="pitch">
+    <h1>Die.<br>Write one new rule.<br><em>Play the game you just changed.</em></h1>
+    <p>A dungeon crawler where every death lets you change the game in plain English. An AI writes the code, tests it, and sews it into your world for good.</p>
+    <div class="row"><a class="cta" href="/play">Play now</a><span>Free, in your browser. Keyboard and mouse.</span></div>
+  </div>
+  <p class="caption">That's the real game back there. A bot is playing it.</p>
+</header>
+
+<main>
+<section class="wish" id="how">
+  <h2>Type anything. It becomes real code.</h2>
+  <div class="tries" role="tablist" aria-label="Rules people have written">
+    <button role="tab" aria-selected="true">dead enemies leave behind a trampoline</button>
+    <button role="tab" aria-selected="false">every enemy is now a chicken</button>
+    <button role="tab" aria-selected="false">I can rewind time 3 seconds</button>
+  </div>
+  <div class="proof2"><article class="note" id="card"></article><pre id="snippet" aria-label="Part of the code the AI wrote"></pre></div>
+  <p class="aside">Real patches, and a piece of the code each one added. There's no menu of effects. The AI reads the game's source and edits it.</p>
+</section>
+
+<section class="loop">
+  <ol>
+    <li><h3>You die</h3><p>Three floors, ten kinds of room, eleven kinds of monster, a boss on every floor. It'll happen.</p></li>
+    <li><h3>You write a rule</h3><p>Pick how it should look from previews that play live, or describe your own.</p></li>
+    <li><h3>The AI builds it</h3><p>It writes the code and the tests. A bot plays your version at high speed to make sure it runs and can still be won.</p></li>
+    <li><h3>There's a catch</h3><p>Every wish works, and every wish costs something. The bigger the wish, the nastier the catch.</p></li>
+  </ol>
+</section>
+
+<section class="split coral">
+  <figure><img src="/shots/boss.jpg" width="1440" height="810" alt="The Maintainer, a boss in a long red coat with a crane for an arm, lowering a stone block onto the player" loading="lazy"></figure>
+  <div>
+    <h2>Then he patches you back</h2>
+    <p>The Maintainer has kept this dungeon tidy for nine hundred years, and he reads your patches. While you play, he writes his own, built to counter exactly what you made.</p>
+    <blockquote>“Some crate-chickens now carry coral ceiling stamps. Your trampolines still work; the landing has acquired paperwork.”</blockquote>
+    <p>The stronger your build, the harder the dungeon pushes. He always leaves you a way to win, and he hates that he has to.</p>
+  </div>
+</section>
+
+<section class="split flip" id="friends">
+  <figure><img src="/shots/coop.jpg" width="1440" height="810" alt="Two players, one with a yellow scarf and one with a blue one, fighting in the same room" loading="lazy"></figure>
+  <div>
+    <h2>Bring three friends</h2>
+    <p>One of you hosts and sends a link. Everyone else just opens it: no account, no install, no key. All of your patches work for all of you.</p>
+    <p>When the party falls, everyone can suggest the next rule. The host picks, and lives with it.</p>
+  </div>
+</section>
+
+<section class="ai" id="ai">
+  <h2>Use the AI you already have</h2>
+  <p>You can play without one. To write rules, connect any of these. A patch usually costs well under a dollar on your own key.</p>
+  <ul class="names"><li>Publik</li><li>OpenAI</li><li>Anthropic</li><li>Grok</li><li>Gemini</li><li>OpenRouter</li><li>Claude Code</li><li>Codex</li><li>Anything that speaks OpenAI</li></ul>
+  <p class="aside">Your key is saved in your browser and sent only when a patch needs it. It isn't kept on the server, and your friends never see it.</p>
+</section>
+
+<section class="ask">
+  <h2>Fair questions</h2>
+  <details><summary>An AI writes code and my browser runs it?</summary><p>Yes, inside a locked box. The game runs in a sandbox with no internet access and no way to reach the page, your files or your keys. If a patch freezes or crashes, the last good version comes back in a few seconds and he makes a remark about it.</p></details>
+  <details><summary>What if my rule breaks the game?</summary><p>Then you never see it. Each patch has to start, pass its own tests, survive a minute of bot play, clear a room and beat the boss. If it fails, the AI gets two more tries. After that you keep the game you had.</p></details>
+  <details><summary>Can I undo something I regret?</summary><p>Any time you die, or from the title screen. You can also save your whole dungeon to a file and load it on another computer.</p></details>
+  <details><summary>How long does a patch take?</summary><p>About a minute with an API key. A few minutes with Claude Code or Codex. You watch it get built and tested while you wait.</p></details>
+  <details><summary>Does it work on a phone?</summary><p>Not yet. It needs a keyboard and a mouse.</p></details>
+</section>
+
+<section class="last"><h2>What would you change?</h2><a class="cta" href="/play">Go find out</a></section>
+</main>
+<footer><span>PATCH NOTES</span><span>He's still down there.</span></footer>
+<script type="module" src="/host/landing.ts"></script>
+</body>
+</html>
