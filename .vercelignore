@@ -4,3 +4,4 @@ concept
 .env*
 *.md
 data
+docs

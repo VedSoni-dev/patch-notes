@@ -1,12 +1,12 @@
-![The hero fighting through a torchlit dungeon full of patched-in trampolines](https://raw.githubusercontent.com/VedSoni-dev/patch-notes/main/public/shots/cover.jpg)
+![Someone types "every enemy is now a chicken" and the whole dungeon turns into giant chickens](https://raw.githubusercontent.com/VedSoni-dev/patch-notes/main/docs/hero.webp)
 
 # PATCH NOTES
 
-Die. Write one new rule. Play the game you just changed.
+**Die. Write one new rule. Play the game you just changed.**
 
-A dungeon crawler for one to four players, in the browser. Every time you die, you write one new rule in plain English. An AI writes the code for it, a bot tests it, and it becomes part of your game. Then the boss patches you back.
+You die. You type "every enemy is now a chicken". An AI writes the code, a bot tests it, and you walk back into a dungeon full of giant chickens. Then the boss reads your patch and writes one back.
 
-Play it: https://patch-notes-publik.vercel.app
+Play it in your browser, alone or with up to three friends: https://patch-notes-publik.vercel.app
 
 ## How it works
 
